@@ -376,7 +376,7 @@ attribute immediately, then interpret.
 
 ## Tracking AI citations
 
-Keep four evidence planes separate; none is a substitute for another.
+Keep five evidence planes separate; none is a substitute for another.
 
 | Question | Canonical evidence |
 | --- | --- |
